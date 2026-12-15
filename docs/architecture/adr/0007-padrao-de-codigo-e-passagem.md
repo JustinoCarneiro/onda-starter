@@ -9,7 +9,7 @@ Proposta (preparada em 15/12/2026, aguardando revisão do responsável pela meto
 O OndaDev cobre o **processo** (fases, risco, Definition of Done), a **segurança verificável**, a arquitetura (monólito modular e as 6 regras de ouro) e a continuidade entre agentes.
 Não cobre: convenções de código por stack, política de comentários, documentos mínimos para que outra pessoa assuma o projeto, portões de qualidade do projeto derivado nem o ciclo de vida das versões.
 
-A revisão de organização do projeto Start (dezembro/2026) mostrou o custo disso. Foi preciso, depois de pronto: reescrever um README que descrevia outro sistema, criar a documentação de arquitetura, banco e contribuição,
+A revisão de organização de um projeto de origem (dezembro/2026) mostrou o custo disso. Foi preciso, depois de pronto: reescrever um README que descrevia outro sistema, criar a documentação de arquitetura, banco e contribuição,
 registrar oito decisões que fugiam das regras de ouro, mover um protótipo antigo que poluía a raiz, centralizar funções copiadas em 16 telas e escrever regras de arquitetura executáveis (que apontaram um acesso direto ao banco que ninguém havia notado).
 E, na pesquisa de versões, descobriu-se que o framework escolhido no início já saíra do suporte aberto meses antes.
 
