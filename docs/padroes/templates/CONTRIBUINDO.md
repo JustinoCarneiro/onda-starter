@@ -10,9 +10,7 @@ Meta: **rodar tudo e entender onde mexer em menos de uma hora.**
 | --- | --- | --- |
 |  |  |  |
 
-```bash
-# comandos exatos: instalar, rodar os testes, subir o sistema, verificar tudo (um comando só)
-```
+**Comandos exatos** (instalar, testar, subir, verificar tudo): ver o `README.md`, que é a **fonte única**. Não repita comandos aqui.
 
 ## 3. Como trabalhamos
 1. Spec primeiro (história e critério de aceite).
@@ -31,12 +29,20 @@ Meta: **rodar tudo e entender onde mexer em menos de uma hora.**
 <!-- Idioma, nomes, formatação, tratamento de erro, tempo (relógio injetado), acesso a dados. -->
 
 ## 6. Comentários e documentação
-<!-- Resumo de docs/padroes/comentarios-e-documentacao-no-codigo.md e as exceções do projeto. -->
+<!-- Resumo do padrão OndaDev de comentários (`docs/padroes/comentarios-e-documentacao-no-codigo.md` no starter, que pode não existir neste repositório) e as exceções do projeto. -->
 
 ## 7. Commits e revisão
 <!-- Convenção de mensagem, tamanho do commit, o que o PR descreve, checklist de revisão. -->
 
-## 8. Quando algo der errado
+## 8. Dados de teste e ambientes
+| Item | Como obter / onde está |
+| --- | --- |
+| Variáveis | `.env.example` (todas, sem valores reais) |
+| Seeds, usuários e perfis de teste | |
+| Sandboxes de terceiros | |
+| Ambientes (local, homologação, produção) e diferenças | |
+
+## 9. Quando algo der errado
 | Sintoma | Provável causa |
 | --- | --- |
 |  |  |

@@ -23,14 +23,23 @@
 |  |  |  |
 
 ## 5. Testes
-| Onde | O quê | Como rodar |
+Comandos exatos: `README.md` (fonte única).
+
+| Onde | O quê | Pré-requisitos (Docker em execução, portas, variáveis) |
 | --- | --- | --- |
 |  |  |  |
 
-## 6. Implantação e operação
-<!-- Como sobe, limites de recursos, backup e restauração testados, o que depende de autorização. -->
+## 6. Integrações externas
+<!-- Cada sistema externo: o que enviamos/recebemos, contrato (payload, webhook), quem depende de quê, onde ficam as chaves (no cofre, não aqui). -->
 
-## 7. Onde fica cada tipo de decisão
+| Sistema | Direção | Contrato | Quem depende |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+## 7. Implantação e operação
+<!-- Como sobe, limites de recursos, backup e restauração testados, o que depende de autorização. Detalhes no docs/runbook.md. -->
+
+## 8. Onde fica cada tipo de decisão
 | Pergunta | Documento |
 | --- | --- |
 | O que deve fazer? | `docs/product/spec.md` |
