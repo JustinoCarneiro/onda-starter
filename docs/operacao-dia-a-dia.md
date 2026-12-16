@@ -119,6 +119,8 @@ Uma entrega só está pronta quando:
 
 Nunca afirme que teste, CI, deploy ou sincronização passou sem evidência.
 
+Entrega que será **passada a outra pessoa ou equipe** também cumpre [`docs/padroes/passagem-de-projeto.md`](padroes/passagem-de-projeto.md), e a verificação trimestral de versões ([`ciclo-de-vida-de-versoes.md`](padroes/ciclo-de-vida-de-versoes.md)) vale para qualquer projeto em produção.
+
 ## 7. Jira e board
 
 O quadro (`ondaenterprise.atlassian.net`) é uma **projeção de status**, nunca a

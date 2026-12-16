@@ -623,6 +623,7 @@ compartilhadas, failover de cota e CI que valida a própria metodologia.
 | Guia de migração 2.0 → 3.0 | `docs/migracao-2.0-para-3.0.md` |
 | Skills das fases (`ondadev-*`) | `setup/shared/skills/` |
 | Failover de cota / handoff entre agentes | `.ondadev/README.md` |
+| Padrões de código, documentação, portões de qualidade, versões e passagem de projeto | `docs/padroes/` |
 | Papéis Local (Claude) × Worktree (Codex) | `setup/WORKTREE.md` |
 | Ambiente do Codex e ações | `setup/codex/` + `.codex/` |
 | Validação automática (CI + hooks) | `.github/workflows/ci.yml` + `.pre-commit-config.yaml` |
