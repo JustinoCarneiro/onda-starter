@@ -2,7 +2,7 @@
 
 ## Estado
 
-Proposta (preparada em 15/12/2026, aguardando revisão do responsável pela metodologia). Ao integrar, mudar para **Aceita**. Revisada por uma segunda família de modelos (Gemini) em 15/12/2026; os achados que procederam foram incorporados (regra dos 12 meses, classificação de LTS do Node, portões, passagem de acessos, links).
+**Aceita** em 16/12/2026 pelo responsável pela metodologia. Preparada em 15/12/2026 como proposta. Revisada por uma segunda família de modelos (Gemini) em 15/12/2026; os achados que procederam foram incorporados (regra dos 12 meses, classificação de LTS do Node, portões, passagem de acessos, links).
 
 ## Contexto
 
