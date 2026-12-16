@@ -2,7 +2,7 @@
 
 > Complementa o processo (fases, risco, DoD) e a segurança já definidos no OndaDev. Aqui está o que **faz outra pessoa conseguir assumir o código**:
 > documentos mínimos, comentários, portões de qualidade e controle de versões. Origem: a revisão de organização de um projeto de origem (dezembro/2026),
-> que precisou fazer à mão o que este diretório agora descreve. Estado: **proposta** ([ADR 0007](../architecture/adr/0007-padrao-de-codigo-e-passagem.md)).
+> que precisou fazer à mão o que este diretório agora descreve. Estado: **aceita** ([ADR 0007](../architecture/adr/0007-padrao-de-codigo-e-passagem.md)).
 
 ## Quando se aplica
 

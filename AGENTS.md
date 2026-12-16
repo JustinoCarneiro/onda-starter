@@ -15,7 +15,7 @@ criar implementação de negócio.
 | `ROADMAP.md` | Ordem técnica, módulos e estado de entrega. |
 | `docs/architecture/adr/` | Decisões arquiteturais ativas. |
 | `docs/security/` | Classificação de dados, ameaças e controles. |
-| `docs/padroes/` | Padrões de código, documentação, portões de qualidade, ciclo de vida de versões e passagem de projeto (proposta, ADR 0007). |
+| `docs/padroes/` | Padrões de código, documentação, portões de qualidade, ciclo de vida de versões e passagem de projeto (ADR 0007, aceita). |
 | `docs/` | Metodologia, design system, QA e métricas reutilizáveis. |
 | `docs/operacao-dia-a-dia.md` | Guia prático do fluxo diário (fases, risco, cota, DoD, Jira). |
 | `memoria-tecnica/` | Histórico de bugs e decisões; consulte antes de investigar. |
