@@ -57,6 +57,8 @@ Histórias de usuário e critérios de aceite:
 Regras:
 - Ao menos uma história por épico
 - Módulos de risco (pagamento, auth, permissões) têm 2+ critérios
+- Módulos de risco têm também de 1 a 3 invariantes com ID (`INV-1`), que você
+  propõe e o humano aprova — roteiro de perguntas em `docs/invariantes.md`
 - Histórias independentes entre si sempre que possível
 - Classifique os dados conforme `docs/security/data-classification.md`
 

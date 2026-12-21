@@ -25,7 +25,10 @@ primeiro por um teste escrito que justifique a quebra. Texto completo em
 
 Puxe o módulo de maior risco primeiro (regra do coração). Para cada módulo:
 
-1. **Red** — escreva os testes com mocks; eles falham.
+1. **Red** — escreva os testes com mocks; eles falham. Em módulo de risco, cada
+   invariante da spec vira teste conforme `docs/invariantes.md`: gerador
+   concentrado nos limites, vermelho comprovado, banco real quando a regra
+   depende dele. Nunca afrouxe a invariante para o teste passar.
 2. **Green** — só o código necessário para passar.
 3. **Refactor** — DRY e otimização sem quebrar os testes.
 
@@ -70,7 +73,8 @@ trocar) é a **100%** — limiares em `.ondadev/README.md`.
 
 ## Gates
 
-- **G4 — testes verdes?** Não → volta ao ciclo TDD.
+- **G4 — testes verdes?** Não → volta ao ciclo TDD. Em módulo de risco, rode
+  também o teste de mutação na classe da regra e leia o que ficou sem teste.
 - **G5 — pedido de mudança?** Sim → **volta à Fase 1** (`ondadev-spec`): não se
   codifica na hora; atualiza `CLAUDE.md`, atualiza os testes e só então codifica.
 - **G6 — mais módulos na fila?** Sim → puxa o próximo · Não → ative

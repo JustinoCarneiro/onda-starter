@@ -17,6 +17,14 @@ Fase 1 antes de implementar funcionalidades.
 Para cada história, registre o identificador, a prioridade e critérios no
 formato **Dado / Quando / Então**.
 
+### Invariantes (só módulo de risco)
+
+De 1 a 3 por módulo, aprovadas pelo humano — ver [`docs/invariantes.md`](../invariantes.md).
+
+| ID | Regra (sempre / nunca / se, e só se) | Módulo | Dono |
+| --- | --- | --- | --- |
+| INV-1 | | | banco, propriedade ou integração |
+
 ## Requisitos não funcionais
 
 - Segurança e classificação de dados:

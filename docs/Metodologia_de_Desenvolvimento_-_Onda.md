@@ -111,12 +111,13 @@ Scaffolding · Spec Viva · Layout & Congelamento · Blueprint · Esteira XP · 
   2. Mapeamento de épicos.
   3. Quebra em histórias de usuário (“Como [X], quero [Y] para [Z]”).
   4. Critérios de aceite no formato dado-quando-então.
-  5. Geração do `CLAUDE.md` + `spec.md`.
+  5. **Invariantes** dos módulos de risco: de 1 a 3 regras que valem para qualquer entrada, aprovadas pelo humano (`docs/invariantes.md`).
+  6. Geração do `CLAUDE.md` + `spec.md`.
 - **Decisão — G1:** *Requisitos claros o suficiente?* Não → volta ao briefing. Sim → avança.
 - **Saída:** `CLAUDE.md` (fonte única da verdade) + `spec.md`.
 - **Skill:** `ondadev-spec`.
 - **Responsável:** Humano conduz · Cliente fornece · IA redige.
-- **Evidência:** épicos e histórias com critérios Dado/Quando/Então; módulos de risco com 2+ critérios; dados classificados por `docs/security/data-classification.md`.
+- **Evidência:** épicos e histórias com critérios Dado/Quando/Então; módulos de risco com 2+ critérios e de 1 a 3 invariantes aprovadas; dados classificados por `docs/security/data-classification.md`.
 
 ### Fase 2 — Layout & Congelamento Visual
 *Mitiga o risco de o cliente mudar o fluxo depois e destruir o banco. É condicional.*
@@ -143,7 +144,7 @@ Scaffolding · Spec Viva · Layout & Congelamento · Blueprint · Esteira XP · 
   2. Divisão do sistema em **módulos independentes**.
   3. Pesagem de cada módulo (Complexidade + Risco).
   4. Definição dos **contratos de API** (Request/Response) — antes de qualquer código.
-  5. Rastreabilidade história ↔ módulo (relação N:1).
+  5. Rastreabilidade história ↔ módulo (relação N:1) e um dono para cada invariante: banco, teste de propriedade ou teste de integração.
   6. Cada módulo nasce com `**Status:** ⬜ Pendente` — é o quadro Kanban do projeto (ver seção 12).
 - **Saída:** `ROADMAP.md` + contratos + **prazo técnico calculado**.
 - **Skill:** `ondadev-blueprint`.
@@ -156,7 +157,7 @@ Scaffolding · Spec Viva · Layout & Congelamento · Blueprint · Esteira XP · 
 - **Skill:** `ondadev-build`. **Responsável:** Claude (legado com contexto quente) ou Codex (projeto novo, em worktree); o outro revisa R1/R2.
 - **Abertura — Diretiva Primária:** “Leia o `CLAUDE.md` e o `ROADMAP.md`; a partir de agora, não altere a sintaxe do código existente sem um teste que justifique a quebra.”
 - **Ciclo TDD:**
-  - **Red:** IA escreve testes com mocks; eles falham.
+  - **Red:** IA escreve testes com mocks; eles falham. Em módulo de risco, cada invariante vira teste, e regra que depende do banco roda no mesmo banco da produção, sem mock (`docs/invariantes.md`).
   - **Green:** só o código necessário para passar.
   - **Refactor:** aplica DRY e otimiza sem quebrar os testes.
   - **Segurança:** agente `revisor-seguranca` nos módulos de risco.
@@ -165,7 +166,7 @@ Scaffolding · Spec Viva · Layout & Congelamento · Blueprint · Esteira XP · 
 - **Memória técnica:** antes de investigar um bug ou decidir algo fora da spec, consultar `memoria-tecnica/`; ao resolver algo não-trivial, registrar lá (ver seção 11 — critério de quando vale a pena).
 - **Coleta de métricas (leve):** ao fim de cada sessão, uma linha de timesheet em `docs/METRICAS-PROJETO.md`; ao parar por causa externa (cliente, terceiro, infra), abrir e fechar um episódio no log de espera/impedimento do mesmo arquivo. É o que torna a análise de fechamento da Fase 5 possível — ver seção 14.
 - **Decisões:**
-  - **G4 — Testes verdes?** Não → volta ao TDD.
+  - **G4 — Testes verdes?** Não → volta ao TDD. Em módulo de risco, rodar antes o teste de mutação, como diagnóstico.
   - **G5 — Pedido de mudança?** Sim → **retorno à Fase 1**.
   - **G6 — Mais módulos na fila?** Sim → puxa o próximo · Não → avança.
 - **Saída:** todos os módulos testados e commitados.
