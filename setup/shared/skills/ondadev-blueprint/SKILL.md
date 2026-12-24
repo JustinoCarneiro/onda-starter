@@ -52,6 +52,8 @@ Response 400/401/404: { error: string, code: string }
 
 ### 5. Rastreabilidade história ↔ módulo
 Mapeie quais histórias do `spec.md` são atendidas por qual módulo (relação N:1).
+Dê a cada invariante um módulo e um dono (banco, teste de propriedade ou teste
+de integração), conforme `docs/invariantes.md`.
 
 ### 6. Prazo técnico calculado
 
