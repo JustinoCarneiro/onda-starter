@@ -1,7 +1,8 @@
 # Medir se uma skill ajuda
 
 Texto de instrução custa contexto e só vale se mudar o resultado. Use este teste
-ao criar ou ampliar uma skill, ou ao engordar o `AGENTS.md`
+ao criar uma skill ou acrescentar um bloco de instruções a ela ou ao
+`AGENTS.md`; correção pontual não precisa
 ([ADR 0009](architecture/adr/0009-regras-deterministicas-para-agentes.md)).
 
 ## Como
@@ -20,7 +21,7 @@ ao criar ou ampliar uma skill, ou ao engordar o `AGENTS.md`
 ## Como decidir
 
 - **Acerta mais ou exige menos correção:** fica.
-- **Sem diferença visível:** corte o trecho ou a skill.
+- **Sem diferença visível:** repita em mais tarefas; se continuar igual, corte.
 - **Piora, ou só encarece:** remova.
 - Antes de manter uma regra em texto, veja se um lint ou script a garante.
 

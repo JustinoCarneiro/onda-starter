@@ -11,7 +11,7 @@ Um portão é uma verificação **automática e repetível** que falha o build. 
 | Lint com regras de erro real | Bug silencioso (variável não usada, uso indevido de `any`, **hooks do React fora de ordem**) | ESLint flat config + `typescript-eslint` **+ `eslint-plugin-react-hooks`** (a ordem dos hooks não é verificada pelo `typescript-eslint`) |
 | Segredos | Credencial no repositório | gitleaks (já no starter) |
 | **Regra de arquitetura executável** (2 ou 3 regras) | Agente copiando um atalho entre camadas ou módulos | **ArchUnit** (Java), `eslint-plugin-boundaries` (TypeScript), `import-linter` (Python) |
-| Código sem uso (TypeScript) | Agente copiando código morto | `knip` |
+| Código sem uso (TypeScript) | Agente copiando código morto | `knip`, com os pontos de entrada configurados |
 | Auditoria de dependências | Vulnerabilidade conhecida chegando ao usuário | `npm audit --omit=dev --audit-level=high`, OSV-Scanner (ver nota 1) |
 | Atualização automática de dependências | Atraso de versões | Dependabot ou Renovate, que **propõem** PRs; quem decide é a revisão (ver [ciclo de vida](ciclo-de-vida-de-versoes.md)) |
 | Um comando único de verificação | Esquecer um passo | `npm run verificar`, `mvn verify`, `make verificar` |
@@ -40,7 +40,7 @@ Projeto de risco alto adota esta lista **antes do primeiro dado real**, mesmo so
 | Antes do commit | O mesmo comando | Hook ([template](templates/pre-commit.sh)) |
 | No PR | O mesmo comando e o que for lento (E2E) | CI |
 
-Se o comando ficar lento demais para o hook, separe o que é lento para o CI em vez de desligar o hook.
+O comando único reúne o que é **determinístico e roda sem rede**. O que consulta base viva (auditoria de dependências) e o que ficar lento demais para o hook (integração, E2E) vai para o CI, que roda o comando único **e mais** essas etapas. Melhor isso do que desligar o hook.
 
 ## 4. Que teste escrever
 
@@ -54,8 +54,8 @@ Se o comando ficar lento demais para o hook, separe o que é lento para o CI em 
 
 ## 5. Regras
 
-1. **Prove que a regra de arquitetura dispara.** Em código existente, escreva a regra e veja-a apontar uma violação real (no projeto de origem, "controller não acessa banco" apontou um acesso que ninguém tinha notado). Em **projeto novo**, sem violação real, crie uma **violação sintética temporária**, veja a regra falhar e remova-a.
-2. **Nada de portão que ninguém roda.** O mesmo comando local e do CI; comandos registrados no `README.md` e no `AGENTS.md` do projeto derivado.
+1. **Prove que a regra de arquitetura dispara.** Em código existente, escreva a regra e veja-a apontar uma violação real (no projeto de origem, "controller não acessa banco" apontou um acesso que ninguém tinha notado). Em **projeto novo**, sem violação real, crie uma **violação sintética temporária**, com o mesmo estilo de import do projeto (inclusive atalhos como `@/`), veja a regra falhar e remova-a.
+2. **Nada de portão que ninguém roda.** O comando único é o mesmo no hook e no CI (o CI pode acrescentar etapas); comandos registrados no `README.md` e no `AGENTS.md` do projeto derivado.
 3. **Aviso não é portão.** Regra que só avisa e todos ignoram é removida ou promovida a erro; deixe poucos avisos conhecidos e anotados.
 4. **Falha de ferramenta de desenvolvimento não é falha de produção:** reporte as duas coisas separadas (`npm audit` completo × `--omit=dev`) e trate as de dev na rotina de atualização.
 5. **Versões fixadas em Actions e imagens.** Tag de versão principal (`@v4`, `node:24`) é **mutável**: se o mantenedor ou o repositório for comprometido, a tag passa a apontar para código malicioso sem abrir PR algum. Por isso: Actions **de terceiros** por **SHA completo do commit** (com a versão num comentário; o Dependabot atualiza assim mesmo); `actions/*` oficiais e imagens oficiais podem usar a versão principal, com o atualizador abrindo os PRs; em risco alto, imagens de produção por **digest** (`@sha256:...`). Aceite cada PR só com os portões verdes. Versões que **não** são LTS não entram em produção ([ciclo de vida](ciclo-de-vida-de-versoes.md)).

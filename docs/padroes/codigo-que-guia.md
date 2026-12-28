@@ -32,3 +32,5 @@ importam a interface. Quem garante é a regra de arquitetura do
   código, aponte a substituta e crie o item no `ROADMAP.md` com o gatilho.
 - Protótipo, experimento e código comentado saem do repositório; o Git guarda.
 - Em TypeScript, o `knip` aponta arquivos, exportações e dependências sem uso.
+  Confirme o apontado antes de apagar: carga dinâmica e referência por texto
+  podem parecer código morto.

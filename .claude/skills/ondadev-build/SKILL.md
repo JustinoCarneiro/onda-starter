@@ -23,7 +23,9 @@ primeiro por um teste escrito que justifique a quebra. Texto completo em
 
 ## Ciclo TDD por módulo
 
-Puxe o módulo de maior risco primeiro (regra do coração). Para cada módulo:
+Puxe o módulo de maior risco primeiro (regra do coração). No primeiro módulo,
+configure as regras de arquitetura do `ROADMAP.md` e veja cada uma falhar com
+uma violação temporária. Para cada módulo:
 
 1. **Red** — escreva os testes; eles falham. Integração é o padrão; mock só para
    serviço externo (`docs/padroes/portoes-de-qualidade.md`). Em módulo de risco, cada

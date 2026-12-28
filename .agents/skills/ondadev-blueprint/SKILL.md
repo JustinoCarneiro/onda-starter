@@ -74,7 +74,7 @@ Compile tudo no `ROADMAP.md` do projeto — fonte única da verdade para a Fase 
 quadro Kanban vivo do projeto. Cada módulo nasce com `**Status:** ⬜ Pendente`.
 
 Estrutura mínima:
-1. Stack, decisões arquiteturais e regras de arquitetura executáveis
+1. Stack, decisões arquiteturais e regras de arquitetura executáveis e estados que o tipo deve impedir
 2. Diagrama do banco
 3. Lista de módulos (ordem de execução, peso, histórias atendidas, status)
 4. Contratos de API por módulo

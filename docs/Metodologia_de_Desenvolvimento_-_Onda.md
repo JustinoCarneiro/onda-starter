@@ -161,8 +161,8 @@ Scaffolding · Spec Viva · Layout & Congelamento · Blueprint · Esteira XP · 
   - **Red:** IA escreve os testes (integração por padrão; mock só para serviço externo); eles falham. Em módulo de risco, cada invariante vira teste, e regra que depende do banco roda no mesmo banco da produção, sem mock (`docs/invariantes.md`).
   - **Green:** só o código necessário para passar.
   - **Refactor:** aplica DRY e otimiza sem quebrar os testes; o que foi substituído é apagado.
-  - **Verificação:** o comando único do projeto roda antes de dar o módulo por pronto (`docs/padroes/portoes-de-qualidade.md`).
   - **Segurança:** agente `revisor-seguranca` nos módulos de risco.
+  - **Verificação:** o comando único do projeto roda antes de dar o módulo por pronto (`docs/padroes/portoes-de-qualidade.md`).
   - **Commit limpo** (Small Release).
   - **Atualiza o status do módulo no `ROADMAP.md`** de `⬜ Pendente` para `✅ Concluído (data)` assim que os testes fecham verdes e o commit é feito — é isso que faz do `ROADMAP.md` o quadro Kanban vivo do projeto (seção 12), não um board externo.
 - **Memória técnica:** antes de investigar um bug ou decidir algo fora da spec, consultar `memoria-tecnica/`; ao resolver algo não-trivial, registrar lá (ver seção 11 — critério de quando vale a pena).

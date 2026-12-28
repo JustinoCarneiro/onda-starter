@@ -28,7 +28,8 @@ encareceram a execução, e recomenda mantê-los no mínimo.
    externo. E2E só nos fluxos críticos. Fuzzing só em entrada não confiável.
 2. A regra de arquitetura executável passa ao **núcleo** dos portões (emenda ao
    [ADR 0007](0007-padrao-de-codigo-e-passagem.md)): 2 ou 3 regras de limite de
-   importação, definidas no Blueprint.
+   importação, definidas no Blueprint. Em TypeScript, o `knip` também entra no
+   núcleo.
 3. O comando único de verificação roda antes de o agente dar a tarefa por
    pronta, e antes do commit por hook.
 4. Os padrões passam a cobrir [o código que guia o agente](../../padroes/codigo-que-guia.md):
@@ -36,7 +37,8 @@ encareceram a execução, e recomenda mantê-los no mínimo.
    substituído.
 5. Regra que passa a ser garantida por ferramenta sai do texto de `AGENTS.md` e
    das skills.
-6. Skill nova ou ampliada é [medida](../../medir-skills.md) com e sem ela.
+6. Skill nova, ou bloco novo de instruções, é [medida](../../medir-skills.md) com
+   e sem ele. Correção pontual não precisa.
 
 ## Consequências
 
