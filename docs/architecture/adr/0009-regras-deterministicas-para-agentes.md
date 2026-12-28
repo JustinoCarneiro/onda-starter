@@ -58,4 +58,4 @@ encareceram a execução, e recomenda mantê-los no mínimo.
 
 ## Estado
 
-Proposta — 2026-12-28.
+**Aceita** em 28/12/2026 pelo responsável pela metodologia.

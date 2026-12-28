@@ -4,7 +4,7 @@
 
 **Aceita** em 16/12/2026 pelo responsável pela metodologia. Preparada em 15/12/2026 como proposta. Revisada por uma segunda família de modelos (Gemini) em 15/12/2026; os achados que procederam foram incorporados (regra dos 12 meses, classificação de LTS do Node, portões, passagem de acessos, links).
 
-Emenda em proposta: o [ADR 0009](0009-regras-deterministicas-para-agentes.md) leva a regra de arquitetura ao núcleo dos portões.
+Emenda (28/12/2026): o [ADR 0009](0009-regras-deterministicas-para-agentes.md) leva a regra de arquitetura ao núcleo dos portões.
 
 ## Contexto
 

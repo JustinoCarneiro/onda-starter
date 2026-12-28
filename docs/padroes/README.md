@@ -18,7 +18,7 @@
 | --- | --- |
 | [`passagem-de-projeto.md`](passagem-de-projeto.md) | Quais documentos todo repositório precisa ter e o que a "primeira hora" de quem chega exige |
 | [`comentarios-e-documentacao-no-codigo.md`](comentarios-e-documentacao-no-codigo.md) | O que comentar, o que não comentar e como documentar pacotes, classes, hooks e migrações |
-| [`codigo-que-guia.md`](codigo-que-guia.md) | Como escrever o código para o agente acertar: tipos, interfaces de módulo e remoção do que foi substituído ([ADR 0009](../architecture/adr/0009-regras-deterministicas-para-agentes.md), proposta) |
+| [`codigo-que-guia.md`](codigo-que-guia.md) | Como escrever o código para o agente acertar: tipos, interfaces de módulo e remoção do que foi substituído ([ADR 0009](../architecture/adr/0009-regras-deterministicas-para-agentes.md), aceita) |
 | [`portoes-de-qualidade.md`](portoes-de-qualidade.md) | O que o CI verifica sozinho (testes, arquitetura, lint, dependências, segredos, SBOM) e como adotar por tamanho de equipe |
 | [`ciclo-de-vida-de-versoes.md`](ciclo-de-vida-de-versoes.md) | Quando atualizar framework, runtime, JDK e banco; verificação trimestral e regra de 12 meses |
 | Templates ([`ARQUITETURA`](templates/ARQUITETURA.md), [`CONTRIBUINDO`](templates/CONTRIBUINDO.md), [`acessos`](templates/acessos.md), [`runbook`](templates/runbook.md), [`versoes`](templates/versoes.md), [`pre-commit`](templates/pre-commit.sh)) | Esqueletos para copiar para o projeto derivado |
