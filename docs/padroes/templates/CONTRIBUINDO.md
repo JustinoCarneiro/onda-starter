@@ -14,11 +14,13 @@ Meta: **rodar tudo e entender onde mexer em menos de uma hora.**
 
 ## 3. Como trabalhamos
 1. Spec primeiro (história e critério de aceite).
-2. Teste que falha, código mínimo, limpeza com os testes verdes.
+2. Teste que falha, código mínimo, limpeza com os testes verdes. Mock só para serviço externo.
 3. Atualizar o status do módulo no ROADMAP.
 4. Decisão que foge do padrão vira ADR.
 5. Revisão de segurança antes de fechar módulo sensível.
-6. Definition of Done: ver `AGENTS.md`.
+6. Rodar o comando único de verificação antes de dar por pronto.
+7. O que foi substituído sai no mesmo PR.
+8. Definition of Done: ver `AGENTS.md`.
 
 ## 4. Onde colocar o quê
 | Você vai... | Faça |

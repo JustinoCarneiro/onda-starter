@@ -55,7 +55,12 @@ Mapeie quais histórias do `spec.md` são atendidas por qual módulo (relação 
 Dê a cada invariante um módulo e um dono (banco, teste de propriedade ou teste
 de integração), conforme `docs/invariantes.md`.
 
-### 6. Prazo técnico calculado
+### 6. Regras que o build garante
+Escolha 2 ou 3 regras de limite de importação e os estados que o tipo deve
+impedir, conforme `docs/padroes/codigo-que-guia.md`. Elas viram portão no
+primeiro módulo.
+
+### 7. Prazo técnico calculado
 
 ```
 Prazo = Fase 2 (≈2d com identidade / ≈4d sem) + Σ(dias dos módulos) + 2d (Fase 5)
@@ -69,7 +74,7 @@ Compile tudo no `ROADMAP.md` do projeto — fonte única da verdade para a Fase 
 quadro Kanban vivo do projeto. Cada módulo nasce com `**Status:** ⬜ Pendente`.
 
 Estrutura mínima:
-1. Stack e decisões arquiteturais
+1. Stack, decisões arquiteturais e regras de arquitetura executáveis e estados que o tipo deve impedir
 2. Diagrama do banco
 3. Lista de módulos (ordem de execução, peso, histórias atendidas, status)
 4. Contratos de API por módulo
