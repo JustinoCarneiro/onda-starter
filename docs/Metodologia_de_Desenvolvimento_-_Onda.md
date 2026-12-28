@@ -145,7 +145,8 @@ Scaffolding · Spec Viva · Layout & Congelamento · Blueprint · Esteira XP · 
   3. Pesagem de cada módulo (Complexidade + Risco).
   4. Definição dos **contratos de API** (Request/Response) — antes de qualquer código.
   5. Rastreabilidade história ↔ módulo (relação N:1) e um dono para cada invariante: banco, teste de propriedade ou teste de integração.
-  6. Cada módulo nasce com `**Status:** ⬜ Pendente` — é o quadro Kanban do projeto (ver seção 12).
+  6. Definição de 2 ou 3 regras de arquitetura executáveis e dos estados que o tipo deve impedir (`docs/padroes/codigo-que-guia.md`).
+  7. Cada módulo nasce com `**Status:** ⬜ Pendente` — é o quadro Kanban do projeto (ver seção 12).
 - **Saída:** `ROADMAP.md` + contratos + **prazo técnico calculado**.
 - **Skill:** `ondadev-blueprint`.
 - **Responsável:** Humano decide arquitetura · Codex gera o roteiro. ADR para decisão durável; threat model se houver módulo R2.
@@ -157,9 +158,10 @@ Scaffolding · Spec Viva · Layout & Congelamento · Blueprint · Esteira XP · 
 - **Skill:** `ondadev-build`. **Responsável:** Claude (legado com contexto quente) ou Codex (projeto novo, em worktree); o outro revisa R1/R2.
 - **Abertura — Diretiva Primária:** “Leia o `CLAUDE.md` e o `ROADMAP.md`; a partir de agora, não altere a sintaxe do código existente sem um teste que justifique a quebra.”
 - **Ciclo TDD:**
-  - **Red:** IA escreve testes com mocks; eles falham. Em módulo de risco, cada invariante vira teste, e regra que depende do banco roda no mesmo banco da produção, sem mock (`docs/invariantes.md`).
+  - **Red:** IA escreve os testes (integração por padrão; mock só para serviço externo); eles falham. Em módulo de risco, cada invariante vira teste, e regra que depende do banco roda no mesmo banco da produção, sem mock (`docs/invariantes.md`).
   - **Green:** só o código necessário para passar.
-  - **Refactor:** aplica DRY e otimiza sem quebrar os testes.
+  - **Refactor:** aplica DRY e otimiza sem quebrar os testes; o que foi substituído é apagado.
+  - **Verificação:** o comando único do projeto roda antes de dar o módulo por pronto (`docs/padroes/portoes-de-qualidade.md`).
   - **Segurança:** agente `revisor-seguranca` nos módulos de risco.
   - **Commit limpo** (Small Release).
   - **Atualiza o status do módulo no `ROADMAP.md`** de `⬜ Pendente` para `✅ Concluído (data)` assim que os testes fecham verdes e o commit é feito — é isso que faz do `ROADMAP.md` o quadro Kanban vivo do projeto (seção 12), não um board externo.

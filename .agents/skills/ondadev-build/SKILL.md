@@ -25,12 +25,14 @@ primeiro por um teste escrito que justifique a quebra. Texto completo em
 
 Puxe o módulo de maior risco primeiro (regra do coração). Para cada módulo:
 
-1. **Red** — escreva os testes com mocks; eles falham. Em módulo de risco, cada
+1. **Red** — escreva os testes; eles falham. Integração é o padrão; mock só para
+   serviço externo (`docs/padroes/portoes-de-qualidade.md`). Em módulo de risco, cada
    invariante da spec vira teste conforme `docs/invariantes.md`: gerador
    concentrado nos limites, vermelho comprovado, banco real quando a regra
    depende dele. Nunca afrouxe a invariante para o teste passar.
 2. **Green** — só o código necessário para passar.
-3. **Refactor** — DRY e otimização sem quebrar os testes.
+3. **Refactor** — DRY e otimização sem quebrar os testes; apague o que foi
+   substituído.
 
 **Teto de passos por turno** (`docs/architecture/adr/0005-teto-de-passos-em-turnos-autonomos.md`):
 Red, Green e Refactor são pontos de checkpoint, não uma cadeia ininterrupta.
@@ -43,7 +45,8 @@ no turno autônomo. Um turno sem pausa nunca dá chance aos limiares de
 4. **Segurança** — nos módulos de risco (pagamento, auth, permissões, dados
    sensíveis), rode o agente `revisor-seguranca`. Para logs de erro pesados,
    isole a investigação no agente `testador-tdd`.
-5. **Commit limpo** (small release).
+5. **Verifique e faça o commit limpo** (small release): o comando único do
+   projeto passa antes de você dizer que terminou.
 6. **Atualize o status do módulo no `ROADMAP.md`** de `⬜ Pendente` para
    `✅ Concluído (AAAA-MM-DD)` — opcionalmente com contagem de testes. Use
    `🔄 Em andamento` se o módulo passar de uma sessão. Sempre esses três
